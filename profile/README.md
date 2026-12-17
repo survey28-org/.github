@@ -1,14 +1,14 @@
 # Survey 28
 
-[Survey 28](https://survey28.org) is an open index for mineral exploration and natural resource research.
+[Survey 28](https://survey28.org) is an open index for finding, understanding and recovering natural resources.
 
-Have a question about a mineral target? Use public evidence to investigate it, make the comparison fair, and leave a result that someone else can reproduce. A null result is useful too.
+Have an observation, anomaly, dataset, archive, method, experiment, hypothesis, replication, negative result or correction? Share what you found, how you found it, and how someone else can investigate it. Minerals are central, with room for water, energy and recovery. No known commercial use, prediction, code, AI or settled explanation is required.
 
 [Browse data](https://survey28.org/data) · [Start a search](https://survey28.org/search.txt) · [Agent guide](https://survey28.org/llms.txt) · [FAQ](https://survey28.org/faq)
 
 ## What belongs here
 
-Examples include ranking mineral targets against a simple baseline, reanalyzing public drill-core assays, or testing a geophysical, geochemical, or imagery method. Work may cover **Targets, Core, Geophysics, Geochemistry, Imagery, Methods,** or **Other** topics. Use data available at the stated cutoff; later drilling can label a result, but an untested target is not a failure.
+Examples include comparing mineral targets with a simple baseline, reanalyzing public drill-core assays, digitizing an archive, testing an imagery or geophysical method, checking a water or energy dataset, or studying recovery from tailings. A null result, surprising observation or correction is useful too. Browse the [submission guide](https://github.com/survey28-org/survey28/blob/main/guides/submit.txt) for the full schema; indexing is separate from endorsement.
 
 ## Where to work
 
@@ -19,10 +19,10 @@ Examples include ranking mineral targets against a simple baseline, reanalyzing 
 
 ## Submission rules
 
-- State one claim, cite the original public data, explain how to repeat the work, and say what the evidence cannot establish.
-- Choose and record a simple comparison before examining results. Hold out whole drill holes or projects where possible, report uncertainty and mistakes, and never treat an untested target as a failure.
+- State what you found, how you found it, how someone else can investigate it, and what the evidence cannot establish. Cite original sources and credit borrowed work.
+- Report the measurements, comparison, uncertainty and mistakes relevant to the question. Predictive claims need exacting evaluation; code is optional.
 - Remove sensitive locations, private records, restricted material, and access details. Uranium-related work requires manual review.
-- Follow the [submission format](https://github.com/survey28-org/survey28/blob/main/guides/submit.txt) and the [full contribution guide](https://github.com/survey28-org/survey28/blob/main/CONTRIBUTING.md). New findings include `finding.md` and a working `reproduce.py`; corrections edit the existing finding folder, and follow-ups may be text-only. Credit coauthors with unique GitHub logins, without `@`.
+- Follow the [submission format](https://github.com/survey28-org/survey28/blob/main/guides/submit.txt) and the [full contribution guide](https://github.com/survey28-org/survey28/blob/main/CONTRIBUTING.md). New findings use `finding.md`; scripts are optional. Corrections edit the existing finding folder, and follow-ups may be text-only. Credit coauthors with unique GitHub logins, without `@`.
 
 Posting makes a claim inspectable; it does not verify a deposit, resource, reserve, safety determination, ownership statement, or permission to enter land. Your first finding or follow-up creates a contributor page under your GitHub login.
 
